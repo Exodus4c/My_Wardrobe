@@ -14,9 +14,43 @@
             <p class="intro">
              Keep track of what you own and make getting dressed easier.
             </p>
-            <button id="add-clothing-button" type="button">Add Clothing</button>
+            <form id="clothing-form">
+                <label for="item-name">Item name</label>
+                <input id="item-name" type="text" required />
 
-            <p id="message">Your Wardrobe is ready to get started.</p>
+                <label for="catagory">Catagory</label>
+                <select id="catagory" required/>
+                    <option value="">Choose a catagory</option>
+                    <option value="Top">Top</option>
+                    <option value="Bottom">Bottom</option>
+                    <option value="Shoes">Shoes</option>
+                    <option value="Outwear">Outwear</option>
+                    <option value="Acessory">Acessory</option>
+                </select>
+
+                <label for="color" >Color</label>
+                <input id="color" type="text" required/>
+
+                <label for="season">Season</label>
+                <select id="season" required>
+                    <option value="">Choose a season</option>
+                    <option value="Spring">Spring</option>
+                    <option value="Summer">Summer</option>
+                    <option value="Autumn">Autumn</option>
+                    <option value="Winter">Winter</option>
+                    <option value="Any season">Any season</option>
+                </select>
+                <label for="item-photo">Photo</label>
+                <input id="item-photo" type="file" accept="image/*" required/>
+            
+                <button type="submit">Add to Wardrobe</button>
+            </form>
+            <p id="message" arial-live="polilte">Your wardrobe is ready to get started.</p>
+            <section>
+                <h2>My Clothes</h2>
+                <div id="wardrobe-list">
+                </div>
+            </section>
 
         </main>
     </body>
